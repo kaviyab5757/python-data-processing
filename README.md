@@ -1,0 +1,4 @@
+Python scripts for data processing and automation tasks.
+
+Technologies:
+- Python
